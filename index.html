@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rajeshwari N G | Bioinformatician, Computational Genomics Researcher</title>
+<meta name="description" content="Portfolio of Rajeshwari N G: cancer genomics, MSI, NGS workflows, Nextflow, multi-omics and machine learning.">
+<style>
+:root{--bg:#0a1628;--bg2:#0d1c33;--panel:#0f1f38;--line:#1e3556;--cyan:#22d3ee;--text:#eaf2fb;--muted:#9db0ca;--max:1200px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 Georgia,"Times New Roman",serif}
+h1,h2,h3,nav,.tag,.btn,.mono,dt,summary,.lbl{font-family:"Segoe UI",system-ui,-apple-system,sans-serif}
+a{color:var(--cyan)}
+a:focus-visible,.btn:focus-visible,summary:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+header{position:sticky;top:0;background:rgba(10,22,40,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:5}
+nav{max-width:var(--max);margin:auto;display:flex;justify-content:space-between;align-items:center;padding:.8rem 1.5rem;flex-wrap:wrap;gap:.5rem}
+nav b{letter-spacing:.04em}
+nav ul{display:flex;gap:1.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;align-items:center}
+nav a{color:var(--muted);text-decoration:none;font-size:.95rem}
+nav a:hover{color:var(--cyan)}
+nav a.cv{color:var(--cyan);border:1px solid var(--cyan);padding:.25rem .8rem;border-radius:6px}
+section{padding:3rem 1.5rem}
+section:nth-of-type(even){background:var(--bg2)}
+.wrap{max-width:var(--max);margin:auto}
+h2{font-size:1.8rem;margin:0 0 1.2rem}
+p{max-width:none;margin:.6rem 0}
+.hero{min-height:calc(100vh - 62px);display:flex;align-items:center;background:radial-gradient(1000px 500px at 85% 20%,#12335a 0,transparent 70%),var(--bg)}
+.hero .wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:3rem;align-items:center;width:100%}
+.hero h1{font-size:clamp(2.8rem,7vw,5.2rem);line-height:1.02;margin:.3rem 0 1rem;letter-spacing:-.02em}
+.role{color:var(--cyan);font-size:1.25rem;font-family:"Segoe UI",system-ui,sans-serif}
+.open{display:inline-flex;align-items:center;gap:.5rem;border:1px solid #1d6f5c;background:#0c2a2a;color:#6ee7b7;padding:.3rem .9rem;border-radius:99px;font:600 .85rem "Segoe UI",sans-serif;margin-bottom:1.2rem}
+.open i{width:8px;height:8px;border-radius:50%;background:#34d399;display:inline-block}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0 1.4rem}
+.tag{border:1px solid var(--line);color:var(--muted);padding:.2rem .75rem;border-radius:99px;font-size:.85rem}
+.btn{display:inline-block;padding:.65rem 1.3rem;border-radius:6px;text-decoration:none;font-weight:600;margin:0 .6rem .6rem 0}
+.btn.pri{background:var(--cyan);color:var(--bg)}
+.btn.sec{border:1px solid var(--cyan);color:var(--cyan)}
+.glance{background:rgba(15,31,56,.85);border:1px solid var(--line);border-radius:10px;padding:1.4rem}
+.glance div{padding:.7rem 0;border-bottom:1px solid var(--line)}
+.glance div:last-child{border:0}
+.lbl{display:block;font-size:.78rem;color:var(--cyan);margin-bottom:.1rem}
+.glance span:not(.lbl){font-size:.98rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:1.2rem}
+.grid.three{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:1.3rem}
+.card h3{margin:0 0 .4rem;font-size:1.12rem}
+.card p,.card li{color:var(--muted);font-size:.96rem}
+.card p{margin:.3rem 0}
+.mono{font-size:.8rem;color:var(--cyan)}
+.card.on{border-color:var(--cyan)}
+summary{cursor:pointer;color:var(--cyan);font-size:.92rem;margin-top:.7rem}
+ul.plain{padding-left:1.1rem;margin:.4rem 0}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.job .mono{color:var(--muted)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:1rem 2rem}
+.skills b{font-family:"Segoe UI",sans-serif;display:block;font-size:.95rem}
+.skills span{color:var(--muted);font-size:.95rem}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem;margin:.5rem 0}
+.flow span{background:#0a1a30;border:1px solid var(--line);border-radius:5px;padding:.25rem .6rem;font:.8rem "Segoe UI",sans-serif;color:var(--text)}
+.flow em{color:var(--cyan);font-style:normal}
+.facts{display:flex;gap:.6rem;flex-wrap:wrap;margin:.5rem 0}
+.facts div{background:#0a1a30;border:1px solid var(--line);border-radius:6px;padding:.4rem .8rem;font:.85rem "Segoe UI",sans-serif;color:var(--muted)}
+.facts b{color:var(--cyan);font-size:1.2rem;display:block}
+figure{margin:.6rem 0}
+figure img{max-width:100%;border-radius:6px;border:1px solid var(--line);background:#fff}
+figcaption{font:.8rem "Segoe UI",sans-serif;color:var(--muted)}
+.certs li{display:flex;justify-content:space-between;gap:1rem;align-items:center;padding:.35rem 0;border-bottom:1px solid var(--line);list-style:none}
+.certs{padding:0;margin:.4rem 0}
+.certs a{font:.85rem "Segoe UI",sans-serif;white-space:nowrap}
+footer{padding:1.5rem;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;text-align:center}
+@media (max-width:820px){.hero .wrap,.cols{grid-template-columns:1fr}.hero{min-height:0;padding:2.5rem 0}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><nav aria-label="Main">
+<b>RAJESHWARI N G</b>
+<ul>
+<li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li>
+<li><a href="#skills">Skills</a></li><li><a href="#education">Education</a></li><li><a href="#certifications">Certifications</a></li><li><a href="#contact">Contact</a></li>
+<li><a class="cv" href="Rajeshwari_N_G_CV.pdf" download>Download CV</a></li>
+</ul></nav></header>
+
+<main>
+<section class="hero" id="home"><div class="wrap">
+<div>
+<span class="open"><i></i>Open to industry roles and research positions</span>
+<div class="role">Bioinformatician | Computational Genomics Researcher</div>
+<h1>Rajeshwari N G</h1>
+<p>Turning complex genomic data into biological discoveries. I work across NGS analytics, computational genomics, workflow development, multi-omics integration and machine learning to investigate disease biology, with a focus on cancer genomics and precision medicine.</p>
+<div class="tags"><span class="tag">Cancer genomics</span><span class="tag">NGS</span><span class="tag">Nextflow</span><span class="tag">Multi-omics</span><span class="tag">Machine learning</span></div>
+<a class="btn pri" href="Rajeshwari_N_G_CV.pdf" download>Download CV</a>
+<a class="btn sec" href="#projects">See projects</a>
+<a class="btn sec" href="https://github.com/Rajeshwari-2002">GitHub</a>
+<a class="btn sec" href="https://www.linkedin.com/in/rajeshwari-n-g-57a47426b">LinkedIn</a>
+</div>
+<aside class="glance" aria-label="At a glance">
+<div><span class="lbl">Current role</span><span>Junior Research Fellow, VIT Vellore</span></div>
+<div><span class="lbl">Research focus</span><span>Microsatellite instability across solid tumours (DST-funded Indo-Russian project)</span></div>
+<div><span class="lbl">Core strengths</span><span>Variant calling, RNA-seq and scRNA-seq, Nextflow pipelines, ML</span></div>
+<div><span class="lbl">Education</span><span>M.Sc. Bioinformatics, 2025</span></div>
+<div><span class="lbl">Location</span><span>Kerala, India</span></div>
+</aside>
+</div></section>
+
+<section id="about"><div class="wrap">
+<h2>About</h2>
+<p>I am a Bioinformatician and Computational Genomics Researcher currently working as a Junior Research Fellow at the Vellore Institute of Technology (VIT), focusing on computational cancer genomics and the discovery of cancer-associated molecular signatures.</p>
+<p>My work involves analysing complex genomic datasets, from raw sequencing data processing and quality control to variant analysis, microsatellite profiling, functional annotation and biomarker discovery. I have experience with whole-genome sequencing, exome analysis, RNA-seq, metagenomics and multi-omics integration. I develop reproducible bioinformatics workflows using Nextflow and Snakemake, with Python and R for statistical analysis, machine learning and predictive modelling.</p>
+<p>With a foundation in genetics, molecular biology and cancer biology, I aim to bridge computational approaches with biological understanding. My interests lie in uncovering disease-associated molecular patterns, understanding cancer biology and translating genomic data into meaningful insights for biomarker discovery and precision medicine. I am particularly interested in developing scalable computational methods and contributing to interdisciplinary research.</p>
+</div></section>
+
+<section id="experience"><div class="wrap">
+<h2>Experience</h2>
+<div class="cols">
+<div class="card job"><h3>Junior Research Fellow, Vellore Institute of Technology</h3>
+<div class="mono">Feb 2026 – Present</div>
+<ul class="plain">
+<li>Contribute to a DST-funded Indo-Russian collaborative project profiling microsatellite instability (MSI) across multiple solid tumour types using cancer NGS data.</li>
+<li>Developing computational workflows for variant analysis and biomarker discovery using short- and long-read sequencing data to identify microsatellite instability (MSI)-associated diagnostic markers and candidate therapeutic targets across multiple cancer types. Investigating DNA methylation patterns and sequencing-derived kinetic signatures to characterize molecular alterations and support the development of a multi-cancer diagnostic panel.</li>
+<li>Integrate machine learning with genomic features for precision oncology.</li></ul></div>
+<div class="card job"><h3>Research Intern, Bioinformatics Lab, NIT Calicut</h3>
+<div class="mono">Apr 2025 – Jun 2025</div>
+<ul class="plain">
+<li>Conducted integrative multi-omics analysis combining transcriptomic, microbiome and immune-related datasets to identify potential biomarkers associated with lung adenocarcinoma.</li>
+<li>Performed metagenomic profiling, differential expression analysis, statistical analysis and microbe–gene–immune network analysis to investigate molecular interactions and cancer-associated biological pathways.</li>
+<li>Applied machine learning and survival modelling to evaluate candidate biomarkers and explore their potential prognostic significance.</li>
+<li>Developed computational analysis workflows using Python and R, translating complex biological datasets into interpretable research findings.</li></ul></div>
+</div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<h2>Projects</h2>
+<p style="color:var(--muted)">Open any project to see its workflow, key results and code.</p>
+<div class="grid" id="projectGrid"></div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<h2>Skills</h2>
+<div class="skills">
+<div><b>NGS and genomics</b><span>RNA-seq, scRNA-seq, WGS/WES, long-read (PacBio HiFi), GATK, SAMtools, BWA, Bowtie2, HISAT2, STAR, DESeq2, Limma, FastQC, ANNOVAR, VEP, MSIsensor, ExpansionHunter, computational CRISPR analysis</span></div>
+<div><b>Multi-omics and systems biology</b><span>Integrative network analysis, GO, KEGG, GSEA, Cytoscape, NetworkX, immunoinformatics</span></div>
+<div><b>Metagenomics</b><span>QIIME2, MetaPhlAn, Kraken, Galaxy, SILVA, Greengenes, alpha/beta diversity</span></div>
+<div><b>Programming and workflows</b><span>Python, R, SQL, C/C++, Perl/BioPerl, Biopython, Bash/Linux, Git/GitHub, Nextflow, Docker, SAS, SQLite</span></div>
+<div><b>Machine learning</b><span>Scikit-learn, TensorFlow, PyTorch, NumPy, Pandas, SciPy, Seurat, Random Forest, Cox regression</span></div>
+<div><b>Statistics</b><span>Survival analysis, ANOVA, Kruskal-Wallis, PERMANOVA, Wilcoxon, chi-square, Kolmogorov-Smirnov</span></div>
+<div><b>Databases</b><span>TCGA, GEO, NCBI, GenBank, UniProt, PDB, COSMIC, CCLE, ENA, OMIM, UCSC Genome Browser, DAVID</span></div>
+<div><b>Structural biology and CADD</b><span>Molecular docking, QSAR, pharmacophore modelling, AutoDock Vina, SWISS-Dock, PyMOL, RDKit</span></div>
+<div><b>Clinical research</b><span>Clinical data analysis and management, study documentation, GCP</span></div>
+<div><b>Currently learning</b><span>Nextflow DSL2 workflow development, long-read sequencing analysis, machine learning for precision oncology, deep learning with PyTorch, Molecular Dynamics Simulations</span></div>
+</div>
+</div></section>
+
+<section id="education"><div class="wrap">
+<h2>Education</h2>
+<div class="grid three">
+<div class="card"><h3>M.Sc. Bioinformatics</h3><div class="mono">2023 – 2025</div><p>Union Christian College, Aluva (University of Calicut). Score: 74%</p></div>
+<div class="card"><h3>B.Sc. Chemistry</h3><div class="mono">2020 – 2023</div><p>St. Joseph's College (Autonomous), Irinjalakuda. Score: 76.9%</p></div>
+</div>
+</div></section>
+
+<section id="certifications"><div class="wrap">
+<h2>Certifications and training</h2>
+<div class="card"><ul class="certs" id="certList"></ul></div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<h2>Contact</h2>
+<p>I am open to industry roles in bioinformatics and genomics, research positions, PhD opportunities and collaborations.</p>
+<p><a href="mailto:rajeshwaring1012@gmail.com">rajeshwaring1012@gmail.com</a></p>
+<a class="btn pri" href="Rajeshwari_N_G_CV.pdf" download>Download CV</a>
+<a class="btn sec" href="https://www.linkedin.com/in/rajeshwari-n-g-57a47426b">LinkedIn</a>
+<a class="btn sec" href="https://github.com/Rajeshwari-2002">GitHub</a>
+</div></section>
+</main>
+<footer>© <span id="yr"></span> Rajeshwari N G. No patient-level or unpublished data is shown on this site.</footer>
+
+<script>
+const G="https://github.com/Rajeshwari-2002/";
+// img: put a result figure in the images/ folder with this file name and it appears automatically.
+const projects=[
+{t:"Multi-omics network signatures in lung adenocarcinoma",tag:"Immune evasion, survival prediction",repo:"Microbiome-Immune-Gene-Network-Signatures-for-LUAD",img:"images/luad-result.png",
+ d:"End-to-end pipeline integrating TCGA microbiome, immune infiltration and gene expression data to study immune evasion.",
+ flow:["TCGA microbiome, immune and expression data","Preprocessing","Microbe-immune-gene networks","TIDE scoring","GO/KEGG enrichment","RF and Cox survival models","PERMANOVA, Kruskal-Wallis, Wilcoxon"],
+ pts:["Built interaction networks (R, Python, Cytoscape, NetworkX) to find hub signatures linked to patient outcomes.","Applied TIDE immune-sensitivity scoring and ML-based survival modelling."]},
+{t:"EGFR CRISPR-Cas9 guide design and off-target analysis",tag:"CRISPR, Python",repo:"EGFR-CRISPR",img:"images/egfr-result.png",
+ d:"Python workflow for SpCas9 guide RNA design targeting EGFR using GRCh38 and Ensembl annotations.",
+ flow:["GRCh38 + Ensembl EGFR","Guide design","Filter: PAM, GC, quality","Cas-OFFinder (≤3 mismatches)","Rank guides","Simulate deletions","Automated validation"],
+ facts:[["478","candidate guides evaluated"],["2","guides prioritised"],["≤3","mismatches screened"]],
+ pts:["Prioritised EGFR_gRNA_0153 and EGFR_gRNA_0155.","Simulated deletions to assess frameshifts and premature stop codons."]},
+{t:"Single-cell RNA-seq of PBMCs (GSE96583)",tag:"Seurat, SingleR",repo:"Single-Cell-RNA-Seq-Analysis",img:"images/scrna-result.png",
+ d:"Complete scRNA-seq workflow from quality control to annotated immune cell populations.",
+ flow:["GEO GSE96583","QC","Normalisation","HVG selection","PCA","Clustering + UMAP","Markers + SingleR annotation"],
+ pts:["Identified cluster-specific marker genes.","Annotated immune cell populations with reference-based cell typing."]},
+{t:"Nextflow FASTQ quality-control pipeline",tag:"Nextflow, workflow development",repo:"fastq-qc-nf",img:"images/nextflow-result.png",
+ d:"Reproducible Nextflow workflow for quality control of sequencing reads.",
+ flow:["FASTQ files","Nextflow workflow","FastQC","Summary report"],
+ pts:["Built as part of my Nextflow workflow development work."]},
+{t:"AI-powered bioinformatics analysis platform",tag:"Streamlit, Plotly, Ollama",repo:"Bioinformatics-Agent",img:"images/platform-result.png",
+ d:"Interactive app for multi-omics analysis with CSV, TSV, Excel and PDF inputs.",
+ flow:["Upload CSV/TSV/Excel/PDF","Statistics, MSI scoring, DE, GO/KEGG","Plotly visualisation","Local LLM (Ollama) interpretation"],
+ pts:["Statistical modules: t-test, ANOVA, Wilcoxon, chi-square, correlation, survival analysis.","Biological interpretation generated by a locally hosted LLM."]},
+{t:"Clinical trial statistical analysis in SAS",tag:"SAS, clinical data",repo:"Clinical-trail-analysis",img:"images/sas-result.png",
+ d:"SAS pipeline for preprocessing and evaluating patient trial data.",
+ flow:["Trial data","Preprocessing","Baseline change","t-tests and ANOVA","Summary reports + boxplots"],
+ pts:["Evaluated blood pressure and heart rate endpoints across treatment groups."]}
+];
+const grid=document.getElementById("projectGrid");
+projects.forEach(p=>{
+ const c=document.createElement("div");c.className="card";
+ const flow=p.flow.map(x=>`<span>${x}</span>`).join("<em>→</em>");
+ const facts=p.facts?`<div class="facts">${p.facts.map(f=>`<div><b>${f[0]}</b>${f[1]}</div>`).join("")}</div>`:"";
+ c.innerHTML=`<div class="mono">${p.tag}</div><h3>${p.t}</h3><p>${p.d}</p>
+ <details><summary>Workflow, results and code</summary>
+ <p class="mono">Workflow</p><div class="flow">${flow}</div>${facts}
+ <ul class="plain">${p.pts.map(x=>`<li>${x}</li>`).join("")}</ul>
+ <figure><img src="${p.img}" alt="Result figure for ${p.t}" loading="lazy" onerror="this.parentNode.remove()"><figcaption>Result figure</figcaption></figure>
+ <a class="btn sec" href="${G+p.repo}">View on GitHub</a></details>`;
+ c.querySelector("details").addEventListener("toggle",e=>c.classList.toggle("on",e.target.open));
+ grid.appendChild(c);
+});
+// Put each certificate in the certificates/ folder with the file name shown here.
+const certs=[["Good Clinical Practice (GCP), NIDA Clinical Trials Network","gcp.pdf"],["Nextflow Training","nextflow.pdf"],["Deep Learning with PyTorch: Generative Adversarial Networks","pytorch-gan.pdf"],["Power BI Workshop: Data Visualization and Business Intelligence","power-bi.pdf"],["Introduction to Data Analysis Using Microsoft Excel","excel.pdf"],["Project Management: Creating the Work Breakdown Structure","wbs.pdf"]];
+document.getElementById("certList").innerHTML=certs.map(c=>`<li><span>${c[0]}</span><a href="certificates/${c[1]}" target="_blank" rel="noopener">View certificate</a></li>`).join("");
+document.getElementById("yr").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
